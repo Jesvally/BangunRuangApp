@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingLeft="24dp"
+    android:paddingTop="36dp"
+    android:paddingRight="24dp"
+    android:paddingBottom="36dp"
+    android:background="#FAF8FC">
+
+    <TextView
+        android:id="@+id/txvJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator Sederhana : Nama"
+        android:textColor="#3A3D42"
+        android:textSize="26sp"
+        android:layout_marginBottom="28dp" />
+
+    <EditText
+        android:id="@+id/edtAngka1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="5"
+        android:inputType="number"
+        android:textSize="24sp"
+        android:textColor="#3A3D42"
+        android:textColorHint="#3A3D42"
+        android:backgroundTint="#4A4A4A"
+        android:paddingBottom="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/edtAngka2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="3"
+        android:inputType="number"
+        android:textSize="24sp"
+        android:textColor="#3A3D42"
+        android:textColorHint="#3A3D42"
+        android:backgroundTint="#4A4A4A"
+        android:paddingBottom="12dp"
+        android:layout_marginBottom="36dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTambah"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Tambah"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#6553A4"
+        app:cornerRadius="28dp"
+        android:layout_marginBottom="12dp"
+        app:backgroundTintMode="src_over" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnKali"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Kali"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#6553A4"
+        app:cornerRadius="28dp"
+        android:layout_marginBottom="12dp"
+        app:backgroundTintMode="src_over" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBagi"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Bagi"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#6553A4"
+        app:cornerRadius="28dp"
+        android:layout_marginBottom="40dp"
+        app:backgroundTintMode="src_over" />
+
+    <TextView
+        android:id="@+id/txvLabelHasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hasil"
+        android:textColor="#7A7A7A"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/txvHasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="8"
+        android:textColor="#3A3D42"
+        android:textSize="80sp" />
+
+</LinearLayout>
